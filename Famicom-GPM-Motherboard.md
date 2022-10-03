@@ -54,6 +54,8 @@ After drilling, undo the screw again and remove the jig.
 
 Test continuity between the indicated pin pairs and make sure there is none.
 
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/drill_01_intention.jpg" width=800>
+
 Also test all the involved pins against GND to make sure there is no continuity or any resistance. It should be an open line on each of them.
 
 *If in any case, there is continuity or resistance from any of the involved pins to ground, that means the traces to such pin is touching nearby ground planes. You need to carefully inspect the board on both sides. Remove the DA-15 port if necessary, as there is a big ground plane right under the DA-15 port.*
