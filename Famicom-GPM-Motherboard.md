@@ -25,6 +25,7 @@ To easily manipulate these pins, put a syringe needle over the bent pin, heat it
 ## Cut Traces
 
 There are two traces that need to be cut. They are connected to pin 3 and 6 on the pull-up resistor array RM1, counted from right to left.
+
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/cuttrace.jpg" width=800>
 
 *If you are planning to stop using the internal controllers altogether, you can skip the trace cutting and move on.
