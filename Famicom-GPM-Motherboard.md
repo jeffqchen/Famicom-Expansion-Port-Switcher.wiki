@@ -46,7 +46,7 @@ The drill bit size we are going to use will be 1/16 inch (1.59mm).
 
 First, make use of the drill bit length guide to fit the drill bit so only the desired length of the bit is exposed (or if your chuck is too shallow, at least mark the target depth with a piece of tape or marker pen).
 
-Then, undo the screw near the DA-15 port. Lay the jig over the work area, make sure it's laying flush to the PCB, and then secure the jig with the screw. The jig should be snug and NOT moving.
+Then, undo the screw near the DA-15 port. Lay the jig over the work area, make sure it's lying flush to the PCB, and then secure the jig with the screw. The jig should be snug and NOT moving.
 
 Start drilling straight into the two holes indicated on the jig. Make sure you let the drill and the bit do the work.
 
