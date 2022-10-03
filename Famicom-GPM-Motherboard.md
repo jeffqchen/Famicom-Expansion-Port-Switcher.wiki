@@ -135,6 +135,7 @@ This concludes the installation.
 -----
 # Notes
 
+## Case Not Completely Closing
 After putting the machine back together, you might noticed that the case doesn't close nicely around the DA-15 port. This is caused by the lower corners of the SPDT switches slightly pushing up against the bottom shell.
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/case_crack_01.jpg" width=400>
@@ -144,3 +145,7 @@ You might be able to fix that by filing down said corners by a little bit. Just 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/case_crack_02.jpg" width=400>
 
 Not over-tightening the shell screws will also help in such cases.
+
+## Pads On The Internal Controller PCB
+
+There are two sets of SMD pads on the top of this PCB. They are output pads so you can connect them to mods such as NESRGB palette switching or IGR. Pin definitions are written on the silkscreen for your convenience.
