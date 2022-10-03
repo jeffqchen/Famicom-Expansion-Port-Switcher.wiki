@@ -71,6 +71,7 @@ Also test all the involved pins against GND to make sure there is no continuity 
 *There are replacement DA-15 ports being sold on AliExpress so there is no need to worry if you ruined it during removal, though try and not let happen if possible.*
 
 And preparation is concluded.
+
 -----
 # Populate the PCBs
 
