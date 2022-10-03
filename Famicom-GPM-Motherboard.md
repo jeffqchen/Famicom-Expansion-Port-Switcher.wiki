@@ -27,6 +27,8 @@ To easily manipulate these pins, put a syringe needle over the bent pin, heat it
 There are two traces that need to be cut. They are pin 3 and 6 on the pull-up resistor array RM1, counted from right to left.
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/cuttrace.jpg" width=800>
 
+*If you are planning to stop using the internal controllers altogether, you can skip the trace cutting and move on.
+
 ## Drill Out Traces
 
 There are three traces that need to be cut, but they are hidden under the top layer of the PCB, and have to be drilled out instead.
@@ -80,10 +82,15 @@ Lastly, isolate the area indicated on the underside of the DA-15 PCB with a piec
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/da15_isolate.jpg" width=400>
 
+*If you wish to make the modification permanent and save a few bucks on the switches, leave the board unpopulated and close the indicated jumpers instead.*
+
 ## Internal Controller PCB
 Populate the PCB with the aforementioned components, according to the silkscreen. Plain and simple.
 
-<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_populate.jpg" width=400>
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_populate.jpg" width=800>
+
+*If you are planning to stop using the internal controllers all together, leave the board unpopulated and instead bridge the indicated pin pairs*
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_hack.jpg" width=400>
 
 # Installing The PCBs
 
