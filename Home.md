@@ -1,5 +1,3 @@
-# Famicom Expansion Port Switcher Mod
-
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/front_expansion.jpg" width=400>
 
 The expansion ports on the Japanese Famicom consoles have a problem - many North American games are incompatible with the controllers connected to this port, due to the fact that this expansion port did not exist on the NES.
