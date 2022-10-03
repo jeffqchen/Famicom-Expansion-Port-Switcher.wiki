@@ -89,8 +89,9 @@ Populate the PCB with the aforementioned components, according to the silkscreen
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_populate.jpg" width=800>
 
-*If you are planning to stop using the internal controllers all together, leave the board unpopulated and instead bridge the indicated pin pairs*
-<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_hack.jpg" width=400>
+*If you are planning to stop using the internal controllers all together, leave the board unpopulated and instead bridge the indicated pin pairs in red. I'm 100% sure about the implication of bridging the green pair, so if things become unresponsive, unbridge those as a start. (Picture made small since this is a hack)*
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_hack.jpg" width=200>
 
 # Installing The PCBs
 
