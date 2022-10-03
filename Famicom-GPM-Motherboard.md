@@ -28,7 +28,7 @@ There are two traces that need to be cut. They are connected to pin 3 and 6 on t
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/cuttrace.jpg" width=800>
 
-*If you are planning to stop using the internal controllers altogether, you can skip the trace cutting and move on.
+*If you are planning to stop using the internal controllers altogether, you can skip the trace cutting and move on.*
 
 ## Drill Out Traces
 
