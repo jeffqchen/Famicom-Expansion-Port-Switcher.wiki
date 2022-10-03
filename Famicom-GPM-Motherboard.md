@@ -18,6 +18,7 @@ There are a few areas with bent protruding pins that will interfere with our PCB
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/straightenpins_01.jpg" width=800>
 
 To easily manipulate these pins, put a syringe needle over the bent pin, heat it up, then bend them in the way you want. I find this method to be quite reliable.
+
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/straightenpins_02.jpg" width=400>
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/straightenpins_03.jpg" width=400>
 
@@ -52,13 +53,51 @@ Start drilling straight into the two holes indicated on the jig. Make sure you l
 
 After drilling, undo the screw again and remove the jig.
 
-Test continuity between the indicated pin pairs and make sure there is none.
+Test continuity between the indicated pin pairs and make sure there is none. None of these pairs should have continuity to another as well.
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/drill_01_intention.jpg" width=800>
 
 Also test all the involved pins against GND to make sure there is no continuity or any resistance. It should be an open line on each of them.
 
-*If in any case, there is continuity or resistance from any of the involved pins to ground, that means the traces to such pin is touching nearby ground planes. You need to carefully inspect the board on both sides. Remove the DA-15 port if necessary, as there is a big ground plane right under the DA-15 port.*
+*If in any case, there is continuity or resistance from any of the involved pins to ground, that means the traces to such pin is touching nearby ground planes (likely P1D1 or P2D1). You need to carefully inspect the board on both sides. Remove the DA-15 port if necessary, as there is a big ground plane right under the DA-15 port.*
 
 *There are replacement DA-15 ports being sold on AliExpress so there is no need to worry if you ruined it during removal, though try and not let happen if possible.*
+
+And preparation is concluded.
+-----
+# Populate the PCBs
+
+##DA-15 PCB
+Fit the sliding switch into the slot inside the 3D-printed jig, push it all the way in. Then, with a side cutter, trim the protruding legs flush to the surface of the jig. This is to make sure these legs won't be protruding from the under side of the PCB.
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/trim_01.jpg" width=400><img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/trim_02.jpg" width=400>
+
+Then, fit the switches onto the PCB, and solder them in thoroughly. Clean up the excessive solder from joints with your iron so they are as flat as possible.
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/da15_populate.jpg" width=400>
+
+Lastly, isolate the area indicated on the underside of the DA-15 PCB with a piece of tape
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/da15_isolate.jpg" width=400>
+
+## Internal Controller PCB
+Populate the PCB with the aforementioned components, according to the silkscreen. Plain and simple.
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_populate.jpg" width=400>
+
+# Installing The PCBs
+
+## DA-15 PCB
+
+Lay the PCB over the area and try to fi it in. If any corner feels it's being raised by something under it, check the near by pins for excessive solder, and suck it up with some solder wick.
+
+After the PCB is relatively sitting flat to the motherboard as close as possible, try closing the under lid of the console and check for fitment. Both of the switch "handles" should stick out of the slits and be almost flush to the underside of the shell.
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/dryfit_01.jpg" width=400>
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/dryfit_02.jpg" width=400>
+
+If everything checks out, solder in the board as indicated below. I strongly suggest checking whether the board remains flat after soldering the first and 2nd point, and make adjustments accordingly before it's too late.
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/da15_solder_in.jpg" width=400>
+
 
