@@ -60,7 +60,7 @@ After drilling, undo the screw again and remove the jig.
 
 *Positions of drilled holes have been improved and revised after this photo was taken, so please don't use this photo as a reference.*
 
-Test continuity between the indicated pin pairs and make sure there is none. None of these pairs should have continuity to any nearby pins as well.
+Test continuity between the indicated pin pairs and make sure there is none. None of these pairs should have continuity to any adjacent pins as well.
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/drill_01_intention.jpg" width=800>
 
