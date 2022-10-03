@@ -1,3 +1,12 @@
+# Functionality
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/functionality.jpg" width=800>
+
+- 1P and 2P can be switched between internal and external separately.
+- Zapper will still work regardless of the switching.
+- Original internal controllers can be preserved and work along side the expansion controllers simultaneously.
+
+-----
 # Parts
 
 - PCB
