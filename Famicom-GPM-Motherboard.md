@@ -58,7 +58,7 @@ After drilling, undo the screw again and remove the jig.
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/drill_03_afterwards.jpg" width=800>
 
-*Positions of drilled holes have be improved and revised after this photo was taken, so please don't use this photo as a reference.*
+*Positions of drilled holes have been improved and revised after this photo was taken, so please don't use this photo as a reference.*
 
 Test continuity between the indicated pin pairs and make sure there is none. None of these pairs should have continuity to another as well.
 
