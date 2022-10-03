@@ -1,12 +1,12 @@
 # Parts
 
 - PCB
-  - DA-15 Board
-  - Internal Controller Board
+  - DA-15 Board - [Link](https://oshpark.com/projects/hTcfULga)
+  - Internal Controller Board - [Link](https://oshpark.com/projects/1shnBFIh)
 
 - [2x] SS12SDP2 Slide switch, SPDT, 2.54mm Pitched, Through Hole - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Switches/SS12SDP2%20SPDT%20Switch/info.md) 
   - (or any SPDT slide switch in similar dimensions)
-- [2x] SN74AHCT1G08DBVR SMD AND Gate, SOT-23-5
+- [2x] SN74AHCT1G08DBVR SMD AND Gate, SOT-23-5 - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/SN74AHCT1G08DBVR%20Single%20AND%20Gate/info.md)
 - [2x] 330pF SMD Capacitors, Imperial 0603 or 0805 size
 - [4x] 10K SMD Resistors, Imperial 0603 or 0805 size
 
@@ -130,3 +130,16 @@ Then, solder wires from the big pads marked 3 and 6 in the center part of the in
 (*if you went with the no-internal-controller hacky configuration, you don't need to solder these wires*)
 
 This concludes the installation.
+
+-----
+# Notes
+
+After putting the machine back together, you might noticed that the case doesn't close nicely around the DA-15 port. This is caused by the lower corners of the SPDT switches slightly pushing up against the bottom shell.
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/case_crack_01.jpg" width=400>
+
+You might be able to fix that by filing down said corners by a little bit. Just make sure you don't file off too much and ruin those switches.
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/case_crack_02.jpg" width=400>
+
+Not over-tightening the shell screws will also help in such cases.
