@@ -4,7 +4,8 @@
   - DA-15 Board
   - Internal Controller Board
 
-- [2x] SS12SDP2 Slide switch, SPDT, 2.54mm Pitched, Through Hole - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Switches/SS12SDP2%20SPDT%20Switch/info.md) (or any SPDT slide switch in similar dimensions)
+- [2x] SS12SDP2 Slide switch, SPDT, 2.54mm Pitched, Through Hole - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Switches/SS12SDP2%20SPDT%20Switch/info.md) 
+  - (or any SPDT slide switch in similar dimensions)
 - [2x] SN74AHCT1G08DBVR SMD AND Gate, SOT-23-5
 - [2x] 330pF SMD Capacitors, Imperial 0603 or 0805 size
 - [4x] 10K SMD Resistors, Imperial 0603 or 0805 size
