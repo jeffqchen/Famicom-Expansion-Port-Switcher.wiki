@@ -112,7 +112,7 @@ Populate the PCB with the aforementioned components, according to the silkscreen
 
 ## DA-15 PCB
 
-Lay the PCB over the area and try to fi it in. If any corner feels it's being raised by something under it, check the near by pins for excessive solder, and suck it up with some solder wick.
+Lay the PCB over the area and try to fit it in. If any corner feels it's being raised by something under it, check the near by pins for excessive solder, and suck it up with some solder wick.
 
 After the PCB is relatively sitting flat to the motherboard as close as possible, try closing the under lid of the console and check for fitment. Both of the switch "handles" should stick out of the slits and be almost flush to the underside of the shell.
 
