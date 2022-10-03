@@ -126,4 +126,6 @@ Connect the 3 pairs of pins between and DA-15 board and the internal controller 
 
 Then, solder wires from the big pads marked 3 and 6 in the center part of the internal controller board to pin 3 and 6 of RM1 directly above them.
 
-(*if you went the hacky way, you don't need to solder these wires*)
+(*if you went with the no-internal-controller hacky configuration, you don't need to solder these wires*)
+
+This concludes the installation.
