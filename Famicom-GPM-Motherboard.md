@@ -73,9 +73,9 @@ Also test all the involved pins against GND to make sure there is no continuity 
 And preparation is concluded.
 
 -----
-# Populate the PCBs
+# Populate The PCBs
 
-##DA-15 PCB
+## DA-15 PCB
 Fit the sliding switch into the slot inside the 3D-printed jig, push it all the way in. Then, with a side cutter, trim the protruding legs flush to the surface of the jig. This is to make sure these legs won't be protruding from the under side of the PCB.
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/trim_01.jpg" width=400><img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/trim_02.jpg" width=400>
