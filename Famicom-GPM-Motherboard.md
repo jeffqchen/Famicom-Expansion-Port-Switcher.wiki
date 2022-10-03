@@ -55,6 +55,10 @@ Start drilling straight into the two holes indicated on the jig. Make sure you l
 
 After drilling, undo the screw again and remove the jig.
 
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/drill_03_afterwards.jpg" width=800>
+
+*Positions of drilled holes have be improved and revised after this photo was taken, so please don't use this photo as a reference.*
+
 Test continuity between the indicated pin pairs and make sure there is none. None of these pairs should have continuity to another as well.
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/drill_01_intention.jpg" width=800>
@@ -89,7 +93,7 @@ Populate the PCB with the aforementioned components, according to the silkscreen
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_populate.jpg" width=800>
 
-*If you are planning to stop using the internal controllers all together, leave the board unpopulated and instead bridge the indicated pin pairs in red. I'm 100% sure about the implication of bridging the green pair, so if things become unresponsive, unbridge those as a start. (Picture made small since this is a hack)*
+*If you are planning to stop using the internal controllers altogether, leave the board unpopulated and instead bridge the indicated pin pairs in red. I'm 100% sure about the implication of bridging the green pair, so if things become unresponsive, unbridge those as a start. (Picture made small since this is a hack)*
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/internalpcb_hack.jpg" width=200>
 
@@ -108,4 +112,18 @@ If everything checks out, solder in the board as indicated below. I strongly sug
 
 <img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/da15_solder_in.jpg" width=400>
 
+## Internal Controller PCB
 
+Lay the PCB over the internal controller pins and see if the board goes down properly. Straighten pins if any of them is preventing the PCB from going down flat. Suck up excessive solder if necessary.
+
+Then, fill in the round through holes with solder. Make sure enough solder goes down and touches the pins. You can verify connectivity with the contacts in the connector on the other side of the board to make sure.
+
+# Finalizing
+
+<img src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Famicom/GPM/finish.jpg" width=800>
+
+Connect the 3 pairs of pins between and DA-15 board and the internal controller board. The easiest way is to use 3 positions of 2.54mm-pitched straight pin headers. Just remember to trim them so they don't touch anything near by.
+
+Then, solder wires from the big pads marked 3 and 6 in the center part of the internal controller board to pin 3 and 6 of RM1 directly above them.
+
+(*if you went the hacky way, you don't need to solder these wires*)
