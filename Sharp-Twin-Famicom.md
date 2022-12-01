@@ -93,7 +93,13 @@ Solder on the SMD components. Use this project as your soldering practice and ha
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/populate_02.jpg|width=400px]]
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/populate_03.jpg|width=400px]]
 
-
 ------
 
 # Installation
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
