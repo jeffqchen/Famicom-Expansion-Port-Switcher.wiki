@@ -53,7 +53,46 @@ Clean up the outline of the ordered PCB with a file.
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/prepare_pcb.jpg|width=400px]]
 
 ## Assemble The Two PCBs
+**For Full Configuration Only**
+
+The main and the switch PCB can be connected by soldering the six sets of castellated vias.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/PCB_solder.jpg|width=400px]]
+
+### Alternative Method
+
+You can produce a much stronger connection with the help of some right-angle header pins.
+
+First, prepare two sets of 3-pin right-angled pin headers, with the middle one trimmed off, as shown:
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/optional_pin_01.jpg|width=500px]]
+
+Lay the two PCBs together, insert the pins so they hold down the PCBs together in their final position.
+
+Solder down the middle pins on each side.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/optional_pin_02.jpg|width=500px]]
+
+Remove the pin headers, then cut the metal pins loose from the plastic holder.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/optional_pin_03.jpg|width=500px]]
+
+Drop each individual metal pins into the four vias and solder them in place.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/optional_pin_04.jpg|width=500px]]
+
+Flip over the PCB assembly and trim the protruding pins flush to the board.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/optional_pin_05.jpg|width=500px]]
+
 ## Populate Components
+
+Solder on the SMD components. Use this project as your soldering practice and have some fun.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/populate_01.jpg|width=400px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/populate_02.jpg|width=400px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/populate_03.jpg|width=400px]]
+
 
 ------
 
