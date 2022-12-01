@@ -6,6 +6,8 @@ This mod, at its full configuration, allows you to toggle the role of the contro
 - Toggling to the left will merge the inputs into the internal controller lines, eliminating compatibility issues with certain games.
 - Toggling to the right will revert the console back to its stock stage.
 
+*Other simpler configurations are also available and listed below.*
+
 ## Operation
 
 Power down the console first.
