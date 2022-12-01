@@ -20,6 +20,16 @@ Toggle the switch with a flat and thin tool
 ------
 
 # Parts
+- PCB
+  - [Main PCB](https://oshpark.com/projects/wDw3YZYy)
+  - [Switch PCB](https://oshpark.com/projects/oGLUxDYX) (Only needed for FULL configuration)
+
+- EG2208 Toggle Switch, DPDT - [Link](https://github.com/jeffqchen/JeffParts/tree/main/Switches/EG2208%20Toggle%20Switch/info.md)
+
+- [2x] SN74AHCT1G08DBVR SMD AND Gate, SOT-23-5 - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/SN74AHCT1G08DBVR%20Single%20AND%20Gate/info.md) (For U1 & U2 in Full and Merge configurations)
+
+
+
 
 ------
 
