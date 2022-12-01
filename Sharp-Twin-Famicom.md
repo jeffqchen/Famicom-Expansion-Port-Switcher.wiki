@@ -97,9 +97,28 @@ Solder on the SMD components. Use this project as your soldering practice and ha
 
 # Installation
 
+Prepare four sets of straight pin headers as shown below:
+
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
-[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
-[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
-[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
-[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
-[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_01.jpg|width=600px]]
+
+Place the pin headers into place as shown in the photo.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_02.jpg|width=400px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_03.jpg|width=400px]]
+
+Drop the populated PCB assembly into place, with the pins coming through the vias. Then solder everything down while applying pressure to make sure the entire PCB is as low as possible.
+
+Trim the protruding pins on the top side.
+
+Connect power to the PCB assembly. *You can use any Vcc or GND you find convenient.*
+- Connect Vcc to pin 16 on TC40H368P.
+- Connect GND to pin 12 on LHS2160-12.
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_04.jpg|width=600px]]
+
+Note the casing of the upside-down toggle switch is actually touching the mainboard of the Famicom.
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_05.jpg|width=600px]]
+
+------
+
+# Alternative Configurations
