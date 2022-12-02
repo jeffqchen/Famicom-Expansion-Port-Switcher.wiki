@@ -4,7 +4,7 @@
 
 The expansion ports on the Japanese Famicom consoles have a problem - some western games are incompatible with the controllers connected to this port, due to the fact that this expansion port did not exist on the NES, and therefore was ignored by some devs.
 
-Significant Titles Affected:
+## Significant Titles Affected
 - Arkanoid II
 - Battletoads
 - Dragon's Lair
