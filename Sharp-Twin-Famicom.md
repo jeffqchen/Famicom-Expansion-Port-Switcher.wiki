@@ -3,7 +3,7 @@
 
 This mod, at its full configuration, allows you to toggle the role of the controllers connected to the side expansion port on the Twin Famicom.
 
-- Toggling to the left will merge the inputs into the internal controller lines, eliminating compatibility issues with certain games.
+- Toggling to the left will merge the inputs into the internal controller lines, eliminating compatibility issues with [certain games](https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/wiki#significant-titles-affected).
 - Toggling to the right will revert the console back to its stock stage.
 
 *Other simpler configurations are also available and listed below.*
