@@ -41,7 +41,7 @@ Toggle the switch with a flat and thin tool
 
 # Preparing the Motherboard
 
-De-solder, remove and discard resistor R140, R139，R142, R143 as indicated in the photo. Clean up the vias as much as possible.
+De-solder, remove and discard resistor R140, R139, R142, R143 as indicated in the photo. Clean up the vias as much as possible.
 
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/prepare_motherboard.jpg]]
 
