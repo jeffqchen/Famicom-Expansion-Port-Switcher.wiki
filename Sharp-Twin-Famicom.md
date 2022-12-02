@@ -126,6 +126,17 @@ Note the casing of the upside-down toggle switch is actually touching the mainbo
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/main_PCB.png|width=600px]]
 
 ## MERGE
-This configuration does NOT need the switch board. Instead, close the two sets of jumper pads in the MERGE box on the PCB.
+
+This configuration does NOT need the switch board. 
+
+Close the two sets of jumper pads in the MERGE box on the PCB.
 
 In this configuration, the expansion port controller inputs will be permanently merged into the internal controller signals.
+
+## REPLACE
+
+This configuration does NOT need the switch board. Component U1, U2, R7, R8 are not needed.
+
+Close the two sets of jumper pads in the REPLACE box on the PCB.
+
+In this configuration, the expansion port controller inputs will be permanently wired into the internal controller signals. The internal controllers will not function anymore.
