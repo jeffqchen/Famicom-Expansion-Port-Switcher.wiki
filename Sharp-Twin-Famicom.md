@@ -1,5 +1,5 @@
 # Functionality
-[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/functionality.jpg|width=600px]]
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/functionality.jpg|width=800px]]
 
 This mod, at its full configuration, allows you to toggle the role of the controllers connected to the side expansion port on the Twin Famicom.
 
@@ -122,3 +122,10 @@ Note the casing of the upside-down toggle switch is actually touching the mainbo
 ------
 
 # Alternative Configurations
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/main_PCB.png|width=600px]]
+
+## MERGE
+This configuration does NOT need the switch board. Instead, close the two sets of jumper pads in the MERGE box on the PCB.
+
+In this configuration, the expansion port controller inputs will be permanently merged into the internal controller signals.
