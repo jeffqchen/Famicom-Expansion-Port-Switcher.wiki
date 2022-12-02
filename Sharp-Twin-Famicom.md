@@ -144,3 +144,11 @@ This configuration does NOT need the switch board. Component U1, U2, R7, R8 are 
 Close the two sets of jumper pads in the REPLACE box on the PCB.
 
 In this configuration, the expansion port controller inputs will be permanently wired into the internal controller signals. The internal controllers will not function anymore.
+
+------
+
+# Misc
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/misc.jpg|width=600px]]
+
+If in the future you needed to tap into the controller data lines (e.g. IGR, palette switching for NESRGB), please use these two points for controller data instead.
