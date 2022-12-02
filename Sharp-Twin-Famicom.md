@@ -90,6 +90,8 @@ Flip over the PCB assembly and trim the protruding pins flush to the board.
 
 Solder on the SMD components. Use this project as your soldering practice and have some fun.
 
+Note the DPDT switch is mounted upside-down.
+
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/populate_01.jpg|width=300px]]
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/populate_02.jpg|width=300px]]
 
