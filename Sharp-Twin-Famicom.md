@@ -78,7 +78,7 @@ Remove the pin headers, then cut the metal pins loose from the plastic holder.
 
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/optional_pin_03.jpg|width=500px]]
 
-Drop each individual metal pins into the four vias and solder them in place.
+Drop each individual metal pins into each of the four vias and solder them in place.
 
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/optional_pin_04.jpg|width=500px]]
 
