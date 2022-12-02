@@ -56,7 +56,7 @@ Clean up the outline of the ordered PCB with a file.
 ## Assemble The Two PCBs
 **For Full Configuration Only**
 
-The main and the switch PCB can be connected by soldering the six sets of castellated vias.
+The main and the switch PCB can be connected by soldering all six sets of castellated vias.
 
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/PCB_solder.jpg|width=400px]]
 
