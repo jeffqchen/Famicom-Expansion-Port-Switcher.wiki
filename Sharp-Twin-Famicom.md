@@ -39,6 +39,29 @@ Toggle the switch with a flat and thin tool
 
 ------
 
+# Alternative Configurations
+
+[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/main_PCB.png|width=600px]]
+
+## MERGE
+
+In this configuration, the expansion port controller inputs will be permanently merged into the internal controller signals. The internal controllers will work.
+
+This configuration does NOT need the switch board and the DPDT toggle switch.
+
+Close the two sets of jumper pads in the MERGE box on the PCB.
+
+## REPLACE
+
+In this configuration, the expansion port controller inputs will be permanently wired into the internal controller signals. The internal controllers will not function anymore.
+
+This configuration does NOT need the switch board and the DPDT toggle switch. Component U1, U2, R7, R8 are not needed.
+
+Close the two sets of jumper pads in the REPLACE box on the PCB.
+
+
+------
+
 # Preparing the Motherboard
 
 De-solder, remove and discard resistor R140, R139, R142, R143 as indicated in the photo. Clean up the vias as much as possible.
@@ -122,28 +145,6 @@ Connect power to the PCB assembly. *You can use any Vcc or GND you find convenie
 
 Note the casing of the upside-down toggle switch is actually touching the mainboard of the Famicom.
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/install_05.jpg|width=600px]]
-
-------
-
-# Alternative Configurations
-
-[[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/main_PCB.png|width=600px]]
-
-## MERGE
-
-This configuration does NOT need the switch board. 
-
-Close the two sets of jumper pads in the MERGE box on the PCB.
-
-In this configuration, the expansion port controller inputs will be permanently merged into the internal controller signals.
-
-## REPLACE
-
-This configuration does NOT need the switch board. Component U1, U2, R7, R8 are not needed.
-
-Close the two sets of jumper pads in the REPLACE box on the PCB.
-
-In this configuration, the expansion port controller inputs will be permanently wired into the internal controller signals. The internal controllers will not function anymore.
 
 ------
 
