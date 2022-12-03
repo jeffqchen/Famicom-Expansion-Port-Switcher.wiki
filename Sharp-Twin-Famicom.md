@@ -45,20 +45,29 @@ Toggle the switch with a flat and thin tool
 
 ## MERGE
 
-In this configuration, the expansion port controller inputs will be permanently merged into the internal controller signals. The internal controllers will work.
+In this configuration, the expansion port controller inputs will be permanently merged into the internal controller signals.
 
-This configuration does NOT need the switch board and the DPDT toggle switch.
+The internal controllers will work along side the external ones.
+
+Unnecessary parts:
+- Switch board
+- DPDT toggle switch
+- R7, R8
 
 Close the two sets of jumper pads in the MERGE box on the PCB.
 
 ## REPLACE
 
-In this configuration, the expansion port controller inputs will be permanently wired into the internal controller signals. The internal controllers will not function anymore.
+In this configuration, the expansion port controller inputs will be permanently wired into the internal controller signals.
 
-This configuration does NOT need the switch board and the DPDT toggle switch. Component U1, U2, R7, R8 are not needed.
+The internal controllers will NOT function anymore in this configuration.
+
+Unnecessary parts:
+- Switch board
+- DPDT toggle switch
+- U1, U2, R7, R8
 
 Close the two sets of jumper pads in the REPLACE box on the PCB.
-
 
 ------
 
