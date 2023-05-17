@@ -33,9 +33,9 @@ Toggle the switch with a flat and thin tool
   - R1 - R4: 220 Ohm
   - R5 - R8: 10K Ohm
 
-- 2.54mm-Pitched Pin Header, Right Angle  - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/Pin%20Header/2.54mm%20Pitch/Male%20Right-Angle/info.md)
-
 - 2.54mm-Pitched Pin Header, Straight - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/Pin%20Header/2.54mm%20Pitch/Male%20Straight/info.md)
+
+- 2.54mm-Pitched Pin Header, Right Angle (Optional)  - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/Pin%20Header/2.54mm%20Pitch/Male%20Right-Angle/info.md)
 
 ------
 
