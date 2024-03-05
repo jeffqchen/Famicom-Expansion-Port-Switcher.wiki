@@ -86,6 +86,7 @@ We need to first sever the connection between pin 3 of internal port B and pin 4
 The line to cut is on the bottom of the motherboard, near the marking of R140. Pay attention and use the correct picture as your reference.
 
 Seemingly Older Variant:
+
 <img width="800" src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/assets/25773768/28d8a7aa-cd1e-436e-99eb-3ab44e793a5b">
 
 Seemingly Newer Variant:
