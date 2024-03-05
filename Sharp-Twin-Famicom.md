@@ -94,6 +94,8 @@ Seemingly Newer Variant:
 
 Then, solder a bodge wire from pin 3 of internal port B to the indicated via on R142. This is universal.
 
+*Do NOT heat up the controller port pin for too long. They are quite weak and might get damaged.*
+
 <img width="438" src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/assets/25773768/a30e2580-08cf-43dd-86b2-29806707e35d">
 
 
