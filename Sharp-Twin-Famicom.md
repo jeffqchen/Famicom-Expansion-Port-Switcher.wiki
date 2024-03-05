@@ -77,6 +77,24 @@ De-solder, remove and discard resistor R140, R139, R142, R143 as indicated in th
 
 [[https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/blob/main/pics/Twins/prepare_motherboard.jpg]]
 
+## Board Rev DUNTK5630DE Quirk
+
+This board rev wired the P2D0 line directly up to pin 4 of IC102, then sent it to the pull-up resistor and DA-15 port. This is different from the old rev DUNTK4786DE and will interfere with the mod.
+
+We need to first sever the connection between pin 3 of internal port B and pin 4 of IC102. To make things worse, there are two variants of DUNTK5630DE, and the location to cut are slightly different. Pay attention and use the correct picture as your reference.
+
+Seemingly Older Variant:
+
+
+Seemingly Newer Variant:
+
+<img width="800" src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/assets/25773768/a30f4bb8-9e50-456e-92ae-65daa51ff362">
+
+Then, solder a bodge wire from pin 3 of internal port B to the indicated via on R142. This is universal.
+
+<img width="438" src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/assets/25773768/a30e2580-08cf-43dd-86b2-29806707e35d">
+
+
 ------
 
 # Prepare The Mod PCBs
