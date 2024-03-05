@@ -81,7 +81,9 @@ De-solder, remove and discard resistor R140, R139, R142, R143 as indicated in th
 
 This board rev wired the P2D0 line directly up to pin 4 of IC102, then sent it to the pull-up resistor and DA-15 port. This is different from the old rev DUNTK4786DE and will interfere with the mod.
 
-We need to first sever the connection between pin 3 of internal port B and pin 4 of IC102. To make things worse, there are two variants of DUNTK5630DE, and the location to cut are slightly different. Pay attention and use the correct picture as your reference.
+We need to first sever the connection between pin 3 of internal port B and pin 4 of IC102. To make things worse, there are two variants of DUNTK5630DE, and the location to cut are slightly different.
+
+The line to cut is on the bottom of the motherboard, near the marking of R140. Pay attention and use the correct picture as your reference.
 
 Seemingly Older Variant:
 <img width="800" src="https://github.com/jeffqchen/Famicom-Expansion-Port-Switcher/assets/25773768/28d8a7aa-cd1e-436e-99eb-3ab44e793a5b">
